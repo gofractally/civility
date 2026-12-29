@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Civility">
+  <defs><linearGradient id="g" x2="0" y2="1">
+    <stop stop-color="#217965"/><stop offset="1" stop-color="#10483f"/>
+  </linearGradient></defs>
+  <rect width="120" height="120" fill="url(#g)"/>
+  <path fill="#d6f7ad" d="M60 21c9 7 21 12 35 14v20c0 19-12 34-35 45-23-11-35-26-35-45V35c14-2 26-7 35-14Z"/>
+  <path fill="none" stroke="#10483f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="m43 58 12 12 23-26"/>
+</svg>
