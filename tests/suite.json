@@ -1,0 +1,8 @@
+{
+  "entry": "tests/web.ts",
+  "rustTests": {
+    "crates": ["civility-trust"],
+    "packages": ["Tokens", "Civility"],
+    "startBlock": 0
+  }
+}

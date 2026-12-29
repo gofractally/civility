@@ -1,0 +1,80 @@
+/* Suppress marked prose while the owning plugin checks it. Plain app text,
+   trusted account identifiers, amounts and approval controls remain outside. */
+html.civility-active [data-civility]:not([data-civ-state="allow"]):not([data-civ-state="warn"]):not([data-civ-state="shown"]) {
+    display: none !important;
+}
+.civility-caption {
+    display: inline-flex;
+    align-items: center;
+    gap: .45em;
+    margin-block: .25em;
+    padding: .18em .5em;
+    border: 1px solid currentColor;
+    border-radius: .45em;
+    color: inherit;
+    font: inherit;
+    font-size: .88em;
+    font-style: normal;
+    white-space: normal;
+}
+.civility-caption button {
+    cursor: pointer;
+    display: inline-block;
+    background: transparent;
+    padding: .25em .45em;
+    border: 0;
+    border-radius: .3em;
+    text-decoration: underline;
+    font: inherit;
+    color: inherit;
+}
+.civility-advisory {
+    position: fixed;
+    inset: auto 1rem 1rem auto;
+    z-index: 2147483000;
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid currentColor;
+    border-radius: .65rem;
+    padding: .75rem 1rem;
+    max-width: min(28rem, 85vw);
+    box-shadow: 0 4px 20px #0003;
+    pointer-events: none;
+    font: 500 .9rem/1.45 system-ui, sans-serif;
+}
+
+.civility-caption.civility-allowed {
+    padding: 0;
+    margin-block: 0;
+    border: none;
+}
+.civility-allowed .civility-report {
+    font: 500 .75rem/1.4 system-ui, sans-serif;
+    text-decoration: none;
+    opacity: .75;
+}
+.civility-report:focus-visible,
+.civility-report:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+.civility-report-panel {
+    pointer-events: auto;
+    inset: 1rem 1rem auto auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .65rem;
+}
+.civility-report-panel a { color: LinkText; }
+.civility-report-panel button {
+    font: inherit;
+    color: ButtonText;
+    background: ButtonFace;
+    border: 1px solid currentColor;
+    padding: .35rem .65rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+.civility-target { outline: 2px solid currentColor; outline-offset: .3rem; }

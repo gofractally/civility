@@ -1,0 +1,15 @@
+[package]
+name = "civility-lexical"
+version = "1.0.0"
+edition = "2021"
+publish = false
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+rustrict = { version = "0.7", default-features = false, features = ["censor"] }
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
+[workspace]

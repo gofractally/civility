@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 240" preserveAspectRatio="xMaxYMax meet">
+<defs>
+<linearGradient id="sky" x2=".14" y2="1"><stop stop-color="#bfdfcf"/><stop offset=".7" stop-color="#f4eac6"/></linearGradient>
+<linearGradient id="veil"><stop stop-color="#e2efe3"/><stop offset=".42" stop-color="#e2efe3" stop-opacity="0"/></linearGradient>
+<g id="fir"><path fill="currentColor" d="M0 0l-8 23 4-2-9 17 7-3-11 18 8-3-10 16h16v13h6V66h16L9 50l8 3L6 35l7 3-9-17 4 2z"/></g>
+<g id="grove"><use href="#fir" transform="translate(0 15)scale(.7)"/><use href="#fir" x="25" y="0"/><use href="#fir" transform="translate(47 36)scale(.56)"/><use href="#fir" transform="translate(68 5)scale(.9)"/></g>
+<filter id="grain"><feTurbulence baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<path fill="url(#sky)" d="M0 0h690v240H0z"/><circle cx="474" cy="91" r="59" fill="#fff3b6"/>
+<g fill="none" stroke="#f5f3d7" stroke-width="1" opacity=".7"><circle cx="474" cy="91" r="73"/><circle cx="474" cy="91" r="87"/></g>
+<path fill="#abd1b0" d="M0 151 179 86l46 10 32-13 50 21 86 17 95-14 61-24 21 6 67-37 53-13v201H0z"/>
+<path fill="#83b8a2" d="M0 100Q106 74 241 113T439 134Q540 96 609 94L690 76v164H0z"/>
+<path fill="#579685" d="M0 102q120-20 263 36t253-2q110-47 174-31v135H0z"/>
+<path fill="#c6dca6" d="M0 149h526q-124 8-76 15t55 13L230 240H0z"/>
+<path fill="#fbe6ae" d="m474 150-114 4 68 5-49 2 46 3-114 19 61-16-40-1 21-7-94-5z"/>
+<path fill="#326f62" d="M0 137q105 50 234 66t197-21l259-76v134H0z"/>
+<g color="#326f62"><use href="#grove" transform="translate(486 134)scale(.56)"/><use href="#grove" transform="translate(529 105)scale(.7)"/><use href="#grove" transform="translate(593 86)scale(.8)"/></g>
+<path fill="#1d594e" d="M0 171q163-62 310 40t380-91v120H0z"/>
+<g color="#194f45"><use href="#grove" transform="translate(537 136)scale(1.24)"/><use href="#grove" transform="translate(609 46)scale(2.05)"/><use href="#grove" transform="translate(119 98)scale(1.65)"/></g>
+<path fill="#16463e" d="M690 164q-41-18-122 21t-238 55h360z"/>
+<path stroke="#346459" stroke-width="2" fill="none" stroke-linecap="round" d="M351 61q9 0 12 5 5-8 14-9m-62-12q6 0 9 4 3-5 11-7m-8 38q6 0 9 5 4-6 10-7"/>
+<path d="M0 0h690v240H0z" opacity=".09" filter="url(#grain)"/><path d="M0 0h690v240H0z" fill="url(#veil)"/></svg>

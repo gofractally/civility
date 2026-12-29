@@ -1,0 +1,113 @@
+{
+  "name": "Civility",
+  "summary": "Your personal filters and private reputation dashboard.",
+  "category": "tools",
+  "settings": {
+    "contact": {
+      "version": 1,
+      "scope": "contact",
+      "encoding": "pssz",
+      "local": true,
+      "blockChecks": true,
+      "fields": [
+        {
+          "id": 1,
+          "kind": 4,
+          "label": "Incoming language",
+          "help": "Across apps. A rule for a specific app takes precedence. Trusted skips incoming checks.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": [
+            "Automatic",
+            "Trusted",
+            "Strict",
+            "Standard"
+          ],
+          "default": 0
+        },
+        {
+          "id": 2,
+          "kind": 2,
+          "label": "Contact opinion weight (%)",
+          "help": "Trust factor for this contact’s shared judgments when contact trust is enabled. Set zero to ignore them. Appointments are separate.",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "choices": [],
+          "default": 50
+        },
+        {
+          "id": 3,
+          "kind": 5,
+          "label": "Average local risk (%)",
+          "help": "Mean language risk across apps for retained checks.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 4,
+          "kind": 5,
+          "label": "Recent checks",
+          "help": "This device only. The last 30 days of retained observations.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 5,
+          "kind": 7,
+          "label": "Open Civility",
+          "help": "Manage per-app rules and history.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 6,
+          "kind": 5,
+          "label": "Reputation in your network",
+          "help": "A personalized score out of 100 from ratings in your network. Open Civility’s trust network to refresh.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 7,
+          "kind": 5,
+          "label": "Confirmed findings",
+          "help": "Distinct cited items confirmed by your moderators. Reports alone do not count.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 8,
+          "kind": 5,
+          "label": "Moderator status",
+          "help": "Personal appointments and network roles, as of the last refresh. These details expire after two minutes.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        },
+        {
+          "id": 9,
+          "kind": 7,
+          "label": "Manage moderators",
+          "help": "Review appointments and report access in Civility. No changes are made here.",
+          "min": 0,
+          "max": 0,
+          "step": 0,
+          "choices": []
+        }
+      ]
+    }
+  }
+}

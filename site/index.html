@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Civility</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div id="shell">
+      <aside>
+        <a id="brand" href="#overview"
+          ><img src="icon.svg" width="40" height="40" alt="" />Civility</a
+        >
+        <nav aria-label="Navigation" id="nav"></nav>
+        <div id="foot">
+          <a
+            href="/report"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="formal"
+            >Report illegal content or request removal ↗</a
+          >
+          <div id="identity">Connecting…</div>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <div>
+            <div id="kicker">PERSONAL SAFETY</div>
+            <h1 id="title">Overview</h1>
+          </div>
+          <div class="row">
+            <button
+              id="reload"
+              class="icon"
+              title="Refresh"
+              aria-label="Refresh"
+              data-action="refresh"
+            >
+              ↻</button
+            ><button class="primary" data-action="report" id="reportBtn">
+              Report activity
+            </button>
+          </div>
+        </header>
+        <div id="sandbox"></div>
+        <div id="content" tabindex="-1">
+          <p class="note">Opening your private dashboard…</p>
+        </div>
+        <footer>
+          Personal history stays on this device.
+          <a href="/report" target="_blank" rel="noopener noreferrer"
+            >Report without an account or request removal ↗</a
+          >
+        </footer>
+      </main>
+    </div>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <div id="dialog-body"></div>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

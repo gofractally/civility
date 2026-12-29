@@ -1,0 +1,35 @@
+account = "civility"
+
+[service]
+source = "rust/civility"
+
+[query]
+source = "rust/r-civility"
+
+[plugin]
+source = "rust/civility-client-plugin"
+
+[cli]
+source = "rust/civility-cli-view"
+
+[pages]
+source = "site"
+single-page = false
+
+[pages.policy]
+default-src = "'none'"
+script-src = "'self' 'wasm-unsafe-eval'"
+style-src = "'self'"
+img-src = "'self' blob: data:"
+connect-src = "'self' blob: data:"
+worker-src = "'self'"
+font-src = "'self'"
+frame-src = "supervisor.{{root}}"
+frame-ancestors = "'self' home.{{root}}"
+base-uri = "'none'"
+form-action = "'none'"
+object-src = "'none'"
+
+[dependencies]
+ai = "Check text using the local classifier and request a second review when enabled."
+contacts = "Apply contact preferences and local blocks with permission."

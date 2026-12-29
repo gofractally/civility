@@ -1,0 +1,15 @@
+[package]
+name = "civility-client-plugin"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+psibase_client_plugin = "*"
+psio = "*"
+sha2 = "*"
+civility-trust = { path = "../civility-trust" }

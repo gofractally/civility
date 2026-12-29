@@ -1,0 +1,79 @@
+[
+  {
+    "path": "toxic.onnx.bin",
+    "sha256": "6cb1e5e2208afa58e461f070e016bc2cdfe7278327a6df495c92e47bb563d302",
+    "size": 110250454,
+    "group": "wasm",
+    "url": "https://huggingface.co/Xenova/toxic-bert/resolve/65cbc2607cb7fad64f98d1e8a5a3d1f8577895fd/onnx/model_int8.onnx"
+  },
+  {
+    "path": "toxic-tokenizer.json",
+    "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "size": 711396,
+    "group": "tokenizer",
+    "url": "https://huggingface.co/Xenova/toxic-bert/resolve/65cbc2607cb7fad64f98d1e8a5a3d1f8577895fd/tokenizer.json"
+  },
+  {
+    "path": "koala.onnx.bin",
+    "sha256": "f453d21e8e4dd42acf90bd8cc67e04ca1490b5987279778df65208d05e45f5c1",
+    "size": 142967535,
+    "group": "wasm",
+    "url": "https://huggingface.co/KoalaAI/Text-Moderation/resolve/838ade0edb66dcffc5532d08ff6ed5c899abfb5c/onnx/model_int8.onnx"
+  },
+  {
+    "path": "koala-tokenizer.json",
+    "sha256": "02eccb4743ef6eeb5bf1fa77bca58cf5a42094ec91852a767e3825b1617f550b",
+    "size": 3559904,
+    "group": "tokenizer",
+    "url": "https://huggingface.co/KoalaAI/Text-Moderation/resolve/838ade0edb66dcffc5532d08ff6ed5c899abfb5c/tokenizer.json"
+  },
+  {
+    "path": "onnx/model_quantized.onnx",
+    "sha256": "6f809f6975a76be2a660032868268cd41e6c0f6e13ad794a18d63279ba9070ec",
+    "size": 268430796,
+    "group": "comparison",
+    "url": "https://huggingface.co/Horizon-Labs/content-safety-guard-small/resolve/1d4b2132d47a9f8f05b59310ef825403a44f5a43/onnx/model_quantized.onnx"
+  },
+  {
+    "path": "tokenizer.json",
+    "sha256": "aebee76d0312011b0d73b08a255d4d11d25c83e9639324870c7b916ea102e13e",
+    "size": 34363287,
+    "group": "comparison",
+    "url": "https://huggingface.co/Horizon-Labs/content-safety-guard-small/resolve/1d4b2132d47a9f8f05b59310ef825403a44f5a43/tokenizer.json"
+  },
+  {
+    "path": "tokenizers.mjs",
+    "size": 55337,
+    "sha256": "4878884d45fb48400e0cdb3c9ba1af906ea737260c7beda874aaae3b3490edd6",
+    "group": "wasm",
+    "url": "https://cdn.jsdelivr.net/npm/@huggingface/tokenizers@0.3.0/dist/tokenizers.min.mjs"
+  },
+  {
+    "path": "tokenizer.cjs",
+    "size": 55859,
+    "sha256": "7fe5ff3bee7daec7f4401f13f222e2d02a3259aa375e56d0ff628e88168dc9c3",
+    "group": "native",
+    "url": "https://cdn.jsdelivr.net/npm/@huggingface/tokenizers@0.3.0/dist/tokenizers.min.cjs"
+  },
+  {
+    "path": "ort.wasm.bundle.min.mjs",
+    "size": 68628,
+    "sha256": "cace3b98bee45c1c40ed04e07b984fb66012acacb702e6aecd9008239bf35e99",
+    "group": "wasm",
+    "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.23.2/dist/ort.wasm.bundle.min.mjs"
+  },
+  {
+    "path": "ort-wasm-simd-threaded.mjs",
+    "size": 20321,
+    "sha256": "90a557d15c02bac4504d95b67f431d8594635ed2a0a62a7f2cd83d090ff91d3e",
+    "group": "wasm",
+    "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.23.2/dist/ort-wasm-simd-threaded.mjs"
+  },
+  {
+    "path": "ort-wasm-simd-threaded.wasm",
+    "size": 11905541,
+    "sha256": "45eaee27761ad883742a8d4b8fce1538d60ce43b51adf1726fafccc59b8c1a15",
+    "group": "wasm",
+    "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.23.2/dist/ort-wasm-simd-threaded.wasm"
+  }
+]
