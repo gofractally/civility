@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "interfaces": {},
+  "libraries": {},
+  "packages": {
+    "inputs/test-chain-kit": {
+      "publisher": "pside",
+      "handle": "bafybeiho7mxuy6nfagigzrweepapgia7zhpmqbxwiq6k3pbgdiv3cdu7eu",
+      "revision": "bd93234606d3ee38cce69d46f3358a558d6f0563",
+      "locations": [
+        "https://github.com/gofractally/pside/tree/bd93234606d3ee38cce69d46f3358a558d6f0563/inputs/test-chain-kit"
+      ]
+    },
+    "inputs/test-host": {
+      "publisher": "psi",
+      "handle": "bafybeiebridjphvgykkfkyvnuep3ar2r3d3d2zn3kkvdtwejryy2ftvoee",
+      "revision": "cf674fa444b3f0127aee15edb1056aec1b5fccf6",
+      "locations": [
+        "https://github.com/gofractally/psi/tree/cf674fa444b3f0127aee15edb1056aec1b5fccf6/inputs/test-host"
+      ]
+    }
+  }
+}
