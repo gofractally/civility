@@ -12,8 +12,8 @@ mod signals;
 use contacts::ContactChoice;
 use policy::*;
 use psibase_client_plugin::{
-    self as pcp, command::Progress, envelope, host, live::Live, table, table::Batch, Error, Remote,
-    Result, Signal, Table,
+    self as pcp, command::Progress, envelope, host, live::Live, method, table, table::Batch, Error,
+    Remote, Result, Signal, Table,
 };
 use reports::Drafts;
 use sha2::{Digest, Sha256};
@@ -761,9 +761,9 @@ async fn submit_change(edit: civility_trust::Edit, live: Option<(String, Vec<u8>
     let owner = viewer();
     let mut tx = host::transaction();
     if let Some((app, proof)) = live {
-        tx.add("liveReport", psio::to_pssz(&(edit, app, proof)));
+        tx.add(method!("liveReport"), psio::to_pssz(&(edit, app, proof)));
     } else {
-        tx.add("change", psio::to_pssz(&(edit,)));
+        tx.add(method!("change"), psio::to_pssz(&(edit,)));
     }
     tx.submit().await?;
     same(&owner)?;
@@ -805,7 +805,7 @@ async fn dispatch(m: pcp::Incoming) -> Result<Vec<u8>> {
     }
     interface::api_dispatch(&Civility, &m.method, &m.body).await
 }
-pcp::export! { contract:2, interfaces:[interface::api::Tag,contact_settings::api::Tag],tables:[Stored,ContactPublication,Profile,Directory,Samples,Drafts,ContactChoice,SignalChoice],
+pcp::export! { contract:4, interfaces:[interface::api::Tag,contact_settings::api::Tag],tables:[Stored,ContactPublication,Profile,Directory,Samples,Drafts,ContactChoice,SignalChoice],
 dispatch: |m:pcp::Incoming| async move {dispatch(m).await}, }
 
 #[cfg(test)]
