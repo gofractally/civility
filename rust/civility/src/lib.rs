@@ -125,12 +125,12 @@ pub fn principal(account: psibase::AccountNumber) -> Option<String> {
     if account.value == 0 {
         return None;
     }
-    let row = psibase::services::accounts::Wrapper::call().getAccount(account)?;
-    Some(if account.is_hashed() {
-        row.display_name()
+    if account.is_hashed() {
+        psibase::services::accounts::numbered_name(account)
     } else {
-        account.to_string()
-    })
+        psibase::services::accounts::Wrapper::call().getAccount(account)?;
+        Some(account.to_string())
+    }
 }
 #[psibase::service(name = "civility")]
 pub mod service {

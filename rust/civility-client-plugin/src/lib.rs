@@ -805,7 +805,7 @@ async fn dispatch(m: pcp::Incoming) -> Result<Vec<u8>> {
     }
     interface::api_dispatch(&Civility, &m.method, &m.body).await
 }
-pcp::export! { contract:4, interfaces:[interface::api::Tag,contact_settings::api::Tag],tables:[Stored,ContactPublication,Profile,Directory,Samples,Drafts,ContactChoice,SignalChoice],
+pcp::export! { contract:6, interfaces:[interface::api::Tag,contact_settings::api::Tag],tables:[Stored,ContactPublication,Profile,Directory,Samples,Drafts,ContactChoice,SignalChoice],
 dispatch: |m:pcp::Incoming| async move {dispatch(m).await}, }
 
 #[cfg(test)]

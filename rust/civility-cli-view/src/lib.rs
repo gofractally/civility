@@ -98,6 +98,6 @@ impl ApiHandler for View {
         Ok(())
     }
 }
-pcp::export! {contract:4,interfaces:[],tables:[],dispatch:|m:pcp::Incoming|async move{
+pcp::export! {contract:6,interfaces:[],tables:[],dispatch:|m:pcp::Incoming|async move{
 if m.from==envelope::HOST{term::view::api_dispatch(&View,&m.method,&m.body).await}else{Ok(Vec::new())}
 },}
